@@ -1,0 +1,12 @@
+let a=10;
+let b=20;
+let res=a+b;
+console.log("addition of two no is:",res);
+ let sub=a-b;
+console.log(" substraction of two no is:",sub);
+let mul=a*b;
+console.log("multiplication of two no is:",mul);
+let module=a%b;
+console.log("module of two no is:",module);
+let dev=a/b;
+console.log("division of two no is :",dev);
