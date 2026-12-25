@@ -37,21 +37,6 @@ Open the project in RStudio.
 Run the R scripts to practice.
 
 
-
-
-📂 Project Structure
-text
-R-Programming/
-├── 01_basic_of_R_lang/
-├── 02_Data_Structures/
-├── 03_Control_Structures/
-├── 04_Functions/
-├── .RData
-├── .Rhistory
-└── README.md
-
-
-
 👩‍💻 Author
 
 Sanjana-dev-AI
